@@ -61,6 +61,10 @@ details p{color:var(--muted);margin:10px 0 0;font-size:16px}
 @media (max-width:560px){.tl>div{flex-direction:column;align-items:flex-start;gap:10px}.tl img.ph{width:100%;max-width:100%}}
 footer{background:var(--hero);color:#b8d3d8;padding:36px 0;font-size:14px}
 footer b{color:#fff}
+.cimg{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;margin-bottom:14px}
+.himg{display:block;width:100%;max-height:420px;object-fit:cover;border-radius:14px;margin-top:36px}
+.stat img.ph,.tl img.ph{aspect-ratio:16/10;object-fit:contain;background:#fff}
+.src a{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -70,7 +74,8 @@ footer b{color:#fff}
 <header class="hero"><div class="wrap">
 <h1>Штучний інтелект на службі медицини</h1>
 <p>Алгоритми допомагають лікарям швидше помічати хвороби, точніше обирати лікування та створювати нові ліки. Розбираємося, як це працює, де вже допомагає і які питання залишаються відкритими.</p>
-<a class="btn" href="#areas">Дізнатися більше</a></div></header>
+<a class="btn" href="#areas">Дізнатися більше</a>
+<img class="himg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Clinicians_in_Intensive_Care_Unit.jpg?width=1280" alt="Медики у відділенні інтенсивної терапії"></div></header>
 
 <section id="about"><div class="wrap">
 <div class="eyebrow">Вступ</div>
@@ -79,10 +84,10 @@ footer b{color:#fff}
 <p class="lead">Основу становить машинне навчання: модель «вчиться» на тисячах чи мільйонах прикладів — знімків, аналізів, історій хвороби, — а потім застосовує набуті знання до нових випадків. Окремий напрям — обробка природної мови, що дозволяє працювати з лікарськими записами, статтями та розмовою з пацієнтом.</p>
 
 <div class="stats">
-<div class="stat"><img class="ph" src="images/imaging.jpeg" alt="Рентген, КТ, МРТ" width="320" height="200" loading="lazy"><b>Зображення</b><span>рентген, КТ, МРТ, знімки шкіри й очного дна</span></div>
-<div class="stat"><img class="ph" src="images/text.jpeg" alt="Медичні записи" width="320" height="200" loading="lazy"><b>Текст</b><span>виписки, протоколи, наукова література</span></div>
-<div class="stat"><img class="ph" src="images/pulses.jpeg" alt="ЕКГ та пульс" width="320" height="200" loading="lazy"><b>Сигнали</b><span>ЕКГ, пульс, дані з носимих пристроїв</span></div>
-<div class="stat"><img class="ph" src="images/dnk.jpeg" alt="ДНК і геном" width="320" height="200" loading="lazy"><b>Геноміка</b><span>послідовності ДНК та молекулярні профілі</span></div>
+<div class="stat"><img class="ph" src="https://commons.wikimedia.org/wiki/Special:FilePath/X-ray_chest_cancer.jpg?width=640" alt="Рентген грудної клітки" width="320" height="200" loading="lazy"><b>Зображення</b><span>рентген, КТ, МРТ, знімки шкіри й очного дна</span></div>
+<div class="stat"><img class="ph" src="https://commons.wikimedia.org/wiki/Special:FilePath/FP111_A4_medical_record_file_%28UK%29.jpg?width=640" alt="Папка з медичною карткою" width="320" height="200" loading="lazy"><b>Текст</b><span>виписки, протоколи, наукова література</span></div>
+<div class="stat"><img class="ph" src="https://commons.wikimedia.org/wiki/Special:FilePath/12_lead_ECG_of_a_26_year_old_male.jpg?width=640" alt="ЕКГ у 12 відведеннях" width="320" height="200" loading="lazy"><b>Сигнали</b><span>ЕКГ, пульс, дані з носимих пристроїв</span></div>
+<div class="stat"><img class="ph" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sanger-sequencing.svg?width=640" alt="Секвенування ДНК за Сенгером" width="320" height="200" loading="lazy"><b>Геноміка</b><span>послідовності ДНК та молекулярні профілі</span></div>
 </div></div></section>
 
 <section id="areas" class="alt"><div class="wrap">
@@ -90,15 +95,15 @@ footer b{color:#fff}
 <h2>Ключові напрями</h2>
 <p class="lead">ШІ не замінює лікаря, а діє як уважний асистент, що ніколи не втомлюється і здатен переглянути величезний масив інформації за секунди.</p>
 <div class="grid">
-<div class="card"><div class="ico">1</div><h3>Медична візуалізація</h3><p>Алгоритми допомагають радіологам виявляти вузлики в легенях, ознаки інсульту, переломи та новоутворення на рентгенівських знімках, КТ і МРТ, розставляючи пріоритети в черзі описів.</p></div>
-<div class="card"><div class="ico">2</div><h3>Діагностика</h3><p>Системи аналізують симптоми, результати аналізів і анамнез, підказуючи можливі діагнози, а також допомагають у дерматології, офтальмології та патоморфології.</p></div>
-<div class="card"><div class="ico">3</div><h3>Розробка ліків</h3><p>Моделі прогнозують структуру білків і взаємодію молекул, скорочуючи пошук кандидатів у препарати та допомагаючи обирати найперспективніші сполуки для випробувань.</p></div>
-<div class="card"><div class="ico">4</div><h3>Персоналізована медицина</h3><p>Поєднуючи генетичні дані, спосіб життя та історію хвороби, алгоритми допомагають підібрати терапію, що найкраще підходить конкретній людині, зокрема в онкології.</p></div>
-<div class="card"><div class="ico">5</div><h3>Прогнозування ризиків</h3><p>Моделі виявляють пацієнтів із підвищеним ризиком погіршення стану, сепсису чи повторної госпіталізації, даючи медикам час втрутитися заздалегідь.</p></div>
-<div class="card"><div class="ico">6</div><h3>Адміністрування</h3><p>Автоматичне складання виписок, розшифровка розмов лікаря з пацієнтом, планування операційних і запису на прийом зменшують паперове навантаження на персонал.</p></div>
-<div class="card"><div class="ico">7</div><h3>Хірургія та робототехніка</h3><p>Роботизовані системи з елементами ШІ підвищують точність рухів, допомагають планувати втручання та забезпечують навігацію під час складних операцій.</p></div>
-<div class="card"><div class="ico">8</div><h3>Телемедицина та моніторинг</h3><p>Смарт-годинники й домашні датчики відстежують пульс, ритм серця, сон і рівень глюкози, а алгоритми сповіщають про відхилення, що потребують уваги лікаря.</p></div>
-<div class="card"><div class="ico">9</div><h3>Психічне здоров’я</h3><p>Цифрові інструменти допомагають виявляти ознаки депресії чи тривожності за анкетами та мовою, підтримують між візитами, але не замінюють фахівця.</p></div>
+<div class="card"><img class="cimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/MRI-Philips.JPG?width=640" alt="Апарат МРТ" loading="lazy"><div class="ico">1</div><h3>Медична візуалізація</h3><p>Алгоритми допомагають радіологам виявляти вузлики в легенях, ознаки інсульту, переломи та новоутворення на рентгенівських знімках, КТ і МРТ, розставляючи пріоритети в черзі описів.</p></div>
+<div class="card"><img class="cimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Fundus_-_diabetic_retinopathy.png?width=640" alt="Знімок очного дна" loading="lazy"><div class="ico">2</div><h3>Діагностика</h3><p>Системи аналізують симптоми, результати аналізів і анамнез, підказуючи можливі діагнози, а також допомагають у дерматології, офтальмології та патоморфології.</p></div>
+<div class="card"><img class="cimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/AlphaFold_2.png?width=640" alt="Передбачення структури білків AlphaFold" loading="lazy"><div class="ico">3</div><h3>Розробка ліків</h3><p>Моделі прогнозують структуру білків і взаємодію молекул, скорочуючи пошук кандидатів у препарати та допомагаючи обирати найперспективніші сполуки для випробувань.</p></div>
+<div class="card"><img class="cimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/DNA_Double_Helix_by_NHGRI.jpg?width=640" alt="Подвійна спіраль ДНК" loading="lazy"><div class="ico">4</div><h3>Персоналізована медицина</h3><p>Поєднуючи генетичні дані, спосіб життя та історію хвороби, алгоритми допомагають підібрати терапію, що найкраще підходить конкретній людині, зокрема в онкології.</p></div>
+<div class="card"><img class="cimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/ICU1a.jpg?width=640" alt="Пацієнт у відділенні інтенсивної терапії" loading="lazy"><div class="ico">5</div><h3>Прогнозування ризиків</h3><p>Моделі виявляють пацієнтів із підвищеним ризиком погіршення стану, сепсису чи повторної госпіталізації, даючи медикам час втрутитися заздалегідь.</p></div>
+<div class="card"><img class="cimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Doctor_consults_with_patient_%287%29.jpg?width=640" alt="Лікар консультує пацієнта" loading="lazy"><div class="ico">6</div><h3>Адміністрування</h3><p>Автоматичне складання виписок, розшифровка розмов лікаря з пацієнтом, планування операційних і запису на прийом зменшують паперове навантаження на персонал.</p></div>
+<div class="card"><img class="cimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Laproscopic_Surgery_Robot.jpg?width=640" alt="Хірургічний робот" loading="lazy"><div class="ico">7</div><h3>Хірургія та робототехніка</h3><p>Роботизовані системи з елементами ШІ підвищують точність рухів, допомагають планувати втручання та забезпечують навігацію під час складних операцій.</p></div>
+<div class="card"><img class="cimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/Smart_Watch.jpg?width=640" alt="Смарт-годинник" loading="lazy"><div class="ico">8</div><h3>Телемедицина та моніторинг</h3><p>Смарт-годинники й домашні датчики відстежують пульс, ритм серця, сон і рівень глюкози, а алгоритми сповіщають про відхилення, що потребують уваги лікаря.</p></div>
+<div class="card"><img class="cimg" src="https://commons.wikimedia.org/wiki/Special:FilePath/20180927-RD-LSC-0048_%2844259432605%29.jpg?width=640" alt="Онлайн-консультація з психічного здоров’я" loading="lazy"><div class="ico">9</div><h3>Психічне здоров’я</h3><p>Цифрові інструменти допомагають виявляти ознаки депресії чи тривожності за анкетами та мовою, підтримують між візитами, але не замінюють фахівця.</p></div>
 </div></div></section>
 
 <section id="how"><div class="wrap">
@@ -146,11 +151,11 @@ footer b{color:#fff}
 <div class="eyebrow">Перспективи</div>
 <h2>Етапи розвитку та погляд уперед</h2>
 <div class="tl" style="margin-top:24px">
-<div><img class="ph" src="images/AIM.png" alt="Експертні системи" width="320" height="200" loading="lazy"><span class="tt"><b>1970-ті</b><p>Перші експертні системи, що підтримували діагностику на основі наборів правил.</p></span></div>
-<div><img class="ph" src="images/2010s.jpeg" alt="Глибоке навчання" width="320" height="200" loading="lazy"><span class="tt"><b>2010-ті</b><p>Глибоке навчання дозволяє розпізнавати зображення на рівні, співставному з фахівцями в окремих задачах.</p></span></div>
-<div><img class="ph" src="images/2020.jpeg" alt="Білки та мовні моделі" width="320" height="200" loading="lazy"><span class="tt"><b>Початок 2020-х</b><p>Прорив у передбаченні структури білків і поява великих мовних моделей, придатних для роботи з медичними текстами.</p></span></div>
-<div><img class="ph" src="images/today.jpeg" alt="ШІ в клініці" width="320" height="200" loading="lazy"><span class="tt"><b>Сьогодні</b><p>ШІ-інструменти поступово входять у щоденну практику: описи знімків, ведення документації, підтримка рішень.</p></span></div>
-<div><img class="ph" src="images/future.jpeg" alt="Цифрові двійники" width="320" height="200" loading="lazy"><span class="tt"><b>Далі</b><p>Мультимодальні моделі, що поєднують знімки, аналізи, геном і текст; «цифрові двійники» пацієнтів; профілактика замість лікування.</p></span></div>
+<div><img class="ph" src="https://commons.wikimedia.org/wiki/Special:FilePath/Timesharing_and_Development_KA-10s_at_BBN%2C_circa_1970.jpg?width=640" alt="Комп’ютери PDP-10, близько 1970 року" width="320" height="200" loading="lazy"><span class="tt"><b>1970-ті</b><p>Перші експертні системи, що підтримували діагностику на основі наборів правил.</p></span></div>
+<div><img class="ph" src="https://commons.wikimedia.org/wiki/Special:FilePath/Colored_neural_network.svg?width=640" alt="Схема нейронної мережі" width="320" height="200" loading="lazy"><span class="tt"><b>2010-ті</b><p>Глибоке навчання дозволяє розпізнавати зображення на рівні, співставному з фахівцями в окремих задачах.</p></span></div>
+<div><img class="ph" src="https://commons.wikimedia.org/wiki/Special:FilePath/The_performance_of_AlphaFold.png?width=640" alt="Передбачення структури білків" width="320" height="200" loading="lazy"><span class="tt"><b>Початок 2020-х</b><p>Прорив у передбаченні структури білків і поява великих мовних моделей, придатних для роботи з медичними текстами.</p></span></div>
+<div><img class="ph" src="https://commons.wikimedia.org/wiki/Special:FilePath/Radiologist_in_San_Diego_CA_2010.jpg?width=640" alt="Лікар-радіолог аналізує знімки" width="320" height="200" loading="lazy"><span class="tt"><b>Сьогодні</b><p>ШІ-інструменти поступово входять у щоденну практику: описи знімків, ведення документації, підтримка рішень.</p></span></div>
+<div><img class="ph" src="https://commons.wikimedia.org/wiki/Special:FilePath/TORNAI-SpectrumOfMedicalImaging.jpg?width=640" alt="Різні типи медичних зображень" width="320" height="200" loading="lazy"><span class="tt"><b>Далі</b><p>Мультимодальні моделі, що поєднують знімки, аналізи, геном і текст; «цифрові двійники» пацієнтів; профілактика замість лікування.</p></span></div>
 </div>
 </div></section>
 
@@ -176,6 +181,27 @@ footer b{color:#fff}
 <li><a href="https://umj.com.ua/uk/publikatsia-257497-tehnologiyi-shtuchnogo-intelektu-v-suchasnij-meditsini-vprovadzhennya-ta-problematika">https://umj.com.ua/uk/publikatsia-257497-tehnologiyi-shtuchnogo-intelektu-v-suchasnij-meditsini-vprovadzhennya-ta-problematika</a></li>
 <li><a href="https://umj.com.ua/uk/publikatsia-241221-rozvitok-shtuchnogo-intelektu-v-suchasnij-meditsini">https://umj.com.ua/uk/publikatsia-241221-rozvitok-shtuchnogo-intelektu-v-suchasnij-meditsini</a></li>
 <li><a href="https://www.cehjsouthasia.org/article/artificial-intelligence-in-dr-screening/">https://www.cehjsouthasia.org/article/artificial-intelligence-in-dr-screening/</a></li>  
+</ul></div>
+<div class="card"><h3>Джерела зображень</h3><ul class="src">
+<li><a href="https://commons.wikimedia.org/wiki/File:Clinicians_in_Intensive_Care_Unit.jpg">https://commons.wikimedia.org/wiki/File:Clinicians_in_Intensive_Care_Unit.jpg</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:X-ray_chest_cancer.jpg">https://commons.wikimedia.org/wiki/File:X-ray_chest_cancer.jpg</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:FP111_A4_medical_record_file_(UK).jpg">https://commons.wikimedia.org/wiki/File:FP111_A4_medical_record_file_(UK).jpg</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:12_lead_ECG_of_a_26_year_old_male.jpg">https://commons.wikimedia.org/wiki/File:12_lead_ECG_of_a_26_year_old_male.jpg</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Sanger-sequencing.svg">https://commons.wikimedia.org/wiki/File:Sanger-sequencing.svg</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:MRI-Philips.JPG">https://commons.wikimedia.org/wiki/File:MRI-Philips.JPG</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Fundus_-_diabetic_retinopathy.png">https://commons.wikimedia.org/wiki/File:Fundus_-_diabetic_retinopathy.png</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:AlphaFold_2.png">https://commons.wikimedia.org/wiki/File:AlphaFold_2.png</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:DNA_Double_Helix_by_NHGRI.jpg">https://commons.wikimedia.org/wiki/File:DNA_Double_Helix_by_NHGRI.jpg</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:ICU1a.jpg">https://commons.wikimedia.org/wiki/File:ICU1a.jpg</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Doctor_consults_with_patient_(7).jpg">https://commons.wikimedia.org/wiki/File:Doctor_consults_with_patient_(7).jpg</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Laproscopic_Surgery_Robot.jpg">https://commons.wikimedia.org/wiki/File:Laproscopic_Surgery_Robot.jpg</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Smart_Watch.jpg">https://commons.wikimedia.org/wiki/File:Smart_Watch.jpg</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:20180927-RD-LSC-0048_(44259432605).jpg">https://commons.wikimedia.org/wiki/File:20180927-RD-LSC-0048_(44259432605).jpg</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Timesharing_and_Development_KA-10s_at_BBN,_circa_1970.jpg">https://commons.wikimedia.org/wiki/File:Timesharing_and_Development_KA-10s_at_BBN,_circa_1970.jpg</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg">https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:The_performance_of_AlphaFold.png">https://commons.wikimedia.org/wiki/File:The_performance_of_AlphaFold.png</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Radiologist_in_San_Diego_CA_2010.jpg">https://commons.wikimedia.org/wiki/File:Radiologist_in_San_Diego_CA_2010.jpg</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:TORNAI-SpectrumOfMedicalImaging.jpg">https://commons.wikimedia.org/wiki/File:TORNAI-SpectrumOfMedicalImaging.jpg</a></li>
 </ul></div>
 </div>
 </div></section>
